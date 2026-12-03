@@ -1,0 +1,16 @@
+# Datos secretos (contraseñas, claves)
+.env
+
+# Archivos de registro (logs) y temporales
+*.log
+logs/
+*.tmp
+
+# Archivos del sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configuración de editores
+.vscode/
+.idea/

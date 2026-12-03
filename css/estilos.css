@@ -1,0 +1,271 @@
+/* ===== Colores del manual de marca de Néboa ===== */
+:root {
+  --verde: #398380;        /* Pantone 7718 UP */
+  --verde-oscuro: #115e67; /* Pantone 5473 C */
+  --verde-claro: #499996;  /* Pantone 7716 U */
+  --dorado: #bcb379;       /* Pantone P 3-12 U */
+  --negro: #101820;        /* Pantone Black 6 C */
+  --crema: #f0eee4;        /* Marshmallow */
+  --blanco: #f5f5f1;       /* P 179-1 U */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Urbanist", Arial, sans-serif;
+  color: var(--negro);
+  line-height: 1.6;
+  /* Fondo de ondas (recurso gráfico del manual de marca) */
+  background-color: var(--blanco);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40'%3E%3Cpath d='M0 20 Q30 5 60 20 T120 20' fill='none' stroke='%23e8e5d6' stroke-width='3'/%3E%3C/svg%3E");
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--verde-oscuro);
+}
+
+/* ===== Cabecera y menú ===== */
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+  background: var(--blanco);
+  border-bottom: 3px solid var(--dorado);
+}
+
+.logo {
+  height: 52px;
+  width: auto;
+}
+
+.menu a {
+  color: var(--negro);
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-weight: 600;
+}
+
+.menu a:hover,
+.menu a.activo {
+  color: var(--verde);
+  border-bottom: 2px solid var(--verde);
+}
+
+/* ===== Portada ===== */
+.portada {
+  text-align: center;
+  padding: 6rem 1rem 5rem;
+  color: var(--blanco);
+  background:
+    linear-gradient(rgba(16, 24, 32, 0.7), rgba(17, 94, 103, 0.78)),
+    url("../img/portada.jpg") center / cover;
+}
+
+.portada-logo {
+  width: min(480px, 85%);
+  margin: 0 auto;
+}
+
+.lema {
+  font-size: 1.25rem;
+  font-weight: 300;
+  margin: 1rem 0 2rem;
+}
+
+.boton {
+  display: inline-block;
+  padding: 0.7rem 1.6rem;
+  margin: 0.2rem;
+  background: var(--verde);
+  color: var(--blanco);
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.boton:hover {
+  background: var(--verde-oscuro);
+}
+
+.boton-secundario {
+  background: transparent;
+  border: 2px solid var(--dorado);
+  color: inherit;
+}
+
+/* ===== Bloques de contenido ===== */
+.bloque {
+  max-width: 1000px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+.bloque h1,
+.bloque h2 {
+  color: var(--verde-oscuro);
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.bloque p {
+  margin-bottom: 0.8rem;
+}
+
+.dos-columnas {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.foto {
+  border-radius: 16px;
+  max-height: 380px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.tarjeta {
+  background: var(--crema);
+  border-top: 4px solid var(--dorado);
+  padding: 1.2rem;
+  border-radius: 10px;
+}
+
+.tarjeta h3 {
+  color: var(--verde);
+}
+
+.horario {
+  list-style: none;
+  max-width: 420px;
+}
+
+.horario li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed var(--verde-claro);
+}
+
+.nota {
+  color: #5d6b70;
+  font-size: 0.9rem;
+}
+
+.contacto {
+  text-align: center;
+}
+
+/* ===== Carta ===== */
+.filtros {
+  margin-bottom: 1.5rem;
+}
+
+.filtro {
+  padding: 0.4rem 1.1rem;
+  margin: 0 0.4rem 0.4rem 0;
+  border: 2px solid var(--verde);
+  background: transparent;
+  color: var(--verde);
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+}
+
+.filtro.activo {
+  background: var(--verde);
+  color: var(--blanco);
+}
+
+.productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.producto {
+  background: #fff;
+  padding: 1.2rem;
+  border-radius: 12px;
+  border-left: 4px solid var(--verde);
+  box-shadow: 0 2px 8px rgba(16, 24, 32, 0.08);
+}
+
+.producto p {
+  color: #5d6b70;
+  font-size: 0.95rem;
+}
+
+.precio {
+  display: block;
+  margin-top: 0.6rem;
+  font-weight: 800;
+  color: var(--dorado);
+  font-size: 1.1rem;
+}
+
+.oculto {
+  display: none;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.galeria img {
+  border-radius: 12px;
+  height: 320px;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* ===== Pie ===== */
+.pie {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  background: var(--negro);
+  color: var(--crema);
+  font-size: 0.9rem;
+}
+
+.pie img {
+  width: 160px;
+  margin: 0 auto 1rem;
+}
+
+/* ===== Móvil ===== */
+@media (max-width: 700px) {
+  .dos-columnas,
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+
+  .cabecera {
+    padding: 0.8rem 1rem;
+  }
+
+  .menu a {
+    margin-left: 0.8rem;
+  }
+}
