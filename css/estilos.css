@@ -240,6 +240,45 @@ a {
   object-fit: cover;
 }
 
+/* ===== Eventos ===== */
+.eventos {
+  display: grid;
+  gap: 1rem;
+}
+
+.evento {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+  background: #fff;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(16, 24, 32, 0.08);
+}
+
+.fecha {
+  min-width: 70px;
+  text-align: center;
+  background: var(--verde);
+  color: var(--blanco);
+  border-radius: 10px;
+  padding: 0.4rem;
+  line-height: 1.1;
+}
+
+.fecha strong {
+  display: block;
+  font-size: 1.8rem;
+}
+
+.evento h3 {
+  color: var(--verde-oscuro);
+}
+
+.foto-ancha {
+  max-height: 420px;
+}
+
 /* ===== Pie ===== */
 .pie {
   text-align: center;
