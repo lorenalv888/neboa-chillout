@@ -27,3 +27,6 @@ tipografía Urbanist y el recurso gráfico de las ondas del río.
 ## Cómo verla
 
 Abre `index.html` en el navegador.
+
+## Autora
+Lorena López Vázquez - Curso 2026/27
