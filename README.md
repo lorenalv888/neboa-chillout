@@ -30,3 +30,4 @@ Abre `index.html` en el navegador.
 
 ## Autora
 Lorena López Vázquez - Curso 2026/27
+- `eventos.html`: tardeo, conciertos y eventos.
