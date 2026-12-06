@@ -33,3 +33,4 @@ Lorena López Vázquez - Curso 2026/27
 - `eventos.html`: tardeo, conciertos y eventos.
 - Probando la réplica en Gitea.
 Último cambio hecho desde Visual Studio Code.
+Prueba dos de visual studio code
