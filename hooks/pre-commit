@@ -1,0 +1,17 @@
+#!/bin/sh
+# HOOK pre-commit: se ejecuta ANTES de cada commit.
+# Regla 1: el proyecto debe tener README.md
+# Regla 2: nunca se debe guardar el archivo secreto .env
+
+if [ ! -f "README.md" ]; then
+  echo "ERROR: Falta README.md. Commit cancelado."
+  exit 1
+fi
+
+if git diff --cached --name-only | grep -q "^\.env$"; then
+  echo "ERROR: Estás intentando guardar .env (datos secretos). Commit cancelado."
+  exit 1
+fi
+
+echo "OK (pre-commit): README.md existe y no hay archivos secretos."
+exit 0

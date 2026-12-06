@@ -1,0 +1,14 @@
+#!/bin/sh
+# HOOK commit-msg: comprueba el MENSAJE del commit.
+# Regla: todos los mensajes deben empezar por "TAREA:"
+
+MENSAJE=$(head -n 1 "$1")
+
+if echo "$MENSAJE" | grep -q "^TAREA:"; then
+  echo "OK (commit-msg): el mensaje es correcto."
+  exit 0
+else
+  echo "ERROR: El mensaje del commit debe empezar por TAREA:"
+  echo "Ejemplo: git commit -m \"TAREA: añadir página de contacto\""
+  exit 1
+fi
